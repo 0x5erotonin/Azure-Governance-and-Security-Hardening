@@ -10,8 +10,15 @@ Three guardrails on one Azure resource group, each answering a different governa
 
 ---
 
+## Video walkthrough
+
+[![Watch the walkthrough](https://img.shields.io/badge/Watch%20the%20walkthrough-Loom-625DF5?style=for-the-badge&logo=loom&logoColor=white)](https://www.loom.com/share/9b5f7a26432042a18b470319e3b906a0) <-- Click Here!
+
+---
+
 ## Table of contents
 
+- [Video walkthrough](#video-walkthrough)
 - [What this lab shows](#what-this-lab-shows)
 - [Architecture](#architecture)
 - [NIST CSF mapping](#nist-csf-mapping)
